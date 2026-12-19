@@ -1,9 +1,9 @@
-ffmpeg: n8.1.2
-libvpx: v1.16.0
-svt-av1: v4.1.0
+ffmpeg: n8.1.4
+libvpx: v1.17.0
+svt-av1: v4.3.0
 x264: 0480cb0
-x265: 4.2
-lame: 3.100
+x265: 4.4
+lame: 4.1
 opus: v1.6.1
 mbedtls: v3.4.1
 
