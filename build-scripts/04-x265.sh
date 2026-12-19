@@ -18,8 +18,8 @@ set -e
 set -x
 
 tag=$(repo-src/get-version.sh x265)
-git clone --depth 1 https://bitbucket.org/multicoreware/x265_git.git -b "$tag"
-cd x265_git/build
+git clone --depth 1 https://github.com/Multicorewareinc/x265 -b "$tag"
+cd x265/build
 
 # NOTE: without CMAKE_INSTALL_PREFIX on Windows, files are installed
 # to c:\Program Files.
