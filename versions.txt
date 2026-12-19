@@ -3,6 +3,7 @@ libvpx: v1.17.0
 svt-av1: v4.3.0
 x264: 0480cb0
 x265: 4.4
+mpg123: 1.34.0
 lame: 4.1
 opus: v1.6.1
 mbedtls: v3.4.1
